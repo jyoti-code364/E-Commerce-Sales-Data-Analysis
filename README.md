@@ -27,9 +27,14 @@ To transform raw E-commerce data into meaningful business insights through data 
 
 ## Author
 Jyoti
+
 ## Project Screenshots
+
 ### Power BI Dashboard
-![Power BI Dashboard 1](05_Screenshots/Screenshot 2026-12-18 183415.png)
-![Power BI Dashboard 2](05_Screenshots/Screenshot 2026-12-18 183445.png)
-![Power BI Dashboard 3](05_Screenshots/Screenshot 2026-12-18 183526.png)
+
+![Power BI Dashboard 1](05_Screenshots/Screenshot%202026-12-18%20183415.png)
+
+![Power BI Dashboard 2](05_Screenshots/Screenshot%202026-12-18%20183445.png)
+
+![Power BI Dashboard 3](05_Screenshots/Screenshot%202026-12-18%20183526.png)
 
